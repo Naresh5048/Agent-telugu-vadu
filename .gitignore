@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data.zip
+# Exclude ALL large processed files
+data/processed/*.npy
+data/processed/*.model
+data/processed/*.txt
+data/processed/*.csv
+# Exclude large raw files
+data/raw/pure_telugu_sentences.txt
+# Re-include ONLY small essential files
+!data/processed/stop_words_te.txt
+!data/processed/transliteration_pairs.csv
+!data/processed/corpus_stats_dashboard.csv
+!data/processed/telugu_morph_suffixes.txt
+!data/processed/chatbot_sample_output.txt
+!data/processed/ner_sample_output.txt
+!data/processed/pos_tagger_sample_output.txt
+!data/processed/rag_sample_output.txt
+!data/processed/sentiment_sample_output.txt
+!data/processed/summary_sample_output.txt
+!data/processed/lang_detector_sample_output.txt
+!data/processed/ngram_lm_sample_output.txt
+# Raw samples are okay if small, but let's just keep the small ones
+data/raw/wiki_telugu_sentences.txt
+data/raw/synthetic_telugu_sentences.txt
