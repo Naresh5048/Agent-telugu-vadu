@@ -1,0 +1,9 @@
+Text: తెలుగు భాష ఎంతో మధురమైనది.
+Detected: TELUGU (Confidence: 0.96)
+
+Text: Hello, how are you?
+Detected: OTHER (Confidence: 1.00)
+
+Text: This is a mix of English and తెలుగు.
+Detected: PARTIAL_TELUGU (Confidence: 0.21)
+

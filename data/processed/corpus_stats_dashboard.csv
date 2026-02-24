@@ -1,0 +1,6 @@
+path,size_kb,lines
+data/processed/augmented_telugu_corpus.txt,45279.68,76912
+data/processed/unigrams.txt,7534.75,232873
+data/processed/bigrams.txt,63159.11,1300547
+data/processed/trigrams.txt,113290.56,1651676
+data/processed/stop_words_te.txt,2.14,126

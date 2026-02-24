@@ -1,0 +1,7 @@
+Sample Sentence: తెలుగు భాష ఎంతో మధురమైనది.
+Tagged tokens:
+తెలుగు	NOUN
+భాష	NOUN
+ఎంతో	STOP
+మధురమైనది	VERB
+.	PUNC

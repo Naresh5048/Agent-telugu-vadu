@@ -1,0 +1,7 @@
+Sample Sentence: హైదరాబాద్‌లో మోదీ గారు టాటా సంస్థ ప్రతినిధిని కలిశారు.
+Extracted Entities:
+హైదరాబాద్‌లో	LOCATION
+మోదీ	PERSON
+గారు	PERSON
+టాటా	ORGANIZATION
+సంస్థ	ORGANIZATION

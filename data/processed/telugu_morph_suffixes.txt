@@ -1,0 +1,37 @@
+# Telugu Inflectional Suffixes (Noun/Verb endings)
+
+## Noun Suffixes (Cases/Vibhakthulu)
+డు - Nom (Masc)
+ము - Nom (Neut)
+వు - Nom
+లు - Nom (Plural)
+ని - Acc
+ను - Acc
+ల - Gen (Plural)
+కు - Dat
+కి - Dat
+తో - Inst
+నే - Inst
+వల్ల - Abl
+కంటే - Abl
+లో - Loc
+పైన - Loc
+
+## Verb Suffixes (Tense/Person/Number)
+తాను - 1st Person Sing Pres
+తాము - 1st Person Plur Pres
+తావు - 2nd Person Sing Pres
+తారు - 2nd Person Plur Pres
+తాడు - 3rd Person Sing Masc Pres
+తది - 3rd Person Sing Fem/Neut Pres
+తారు - 3rd Person Plur Pres
+ను - 1st Person Sing Past
+ము - 1st Person Plur Past
+వు - 2nd Person Sing Past
+రు - 2nd Person Plur Past
+డు - 3rd Person Sing Masc Past
+ది - 3rd Person Sing Fem/Neut Past
+రు - 3rd Person Plur Past
+గా - Gerund
+డం - Verbal Noun
+స్తూ - Continuous
